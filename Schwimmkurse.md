@@ -1,7 +1,5 @@
 Stadtbad Wilmersdorf https://www.sfw-berlin.de/schwimmausbildung
 
-
-
 ***
 
 Zehlendorf https://zehlendorf88.de/seepferdchen
@@ -12,7 +10,7 @@ Swimkids https://www.schwimmschule-swimkids.de/intensivkurse/
 
 https://www.schwimmschule-swimkids.de/intensivkurse/show/12321/?location=494
 
-Moabit PLB https://maps.app.goo.gl/udGjijpaecn5Xit16 (U8+M1)
+Moabit or Prezlauerberg (https://maps.app.goo.gl/udGjijpaecn5Xit16, U8+M1)
 
 ****
 
