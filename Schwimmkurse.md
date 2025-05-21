@@ -10,7 +10,7 @@ Swimkids https://www.schwimmschule-swimkids.de/intensivkurse/
 
 https://www.schwimmschule-swimkids.de/intensivkurse/show/12321/?location=494
 
-Moabit or Prezlauerberg (https://maps.app.goo.gl/udGjijpaecn5Xit16, U8+M1)
+Moabit or Prenzlauerberg (https://maps.app.goo.gl/udGjijpaecn5Xit16, U8+M1)
 
 ****
 
