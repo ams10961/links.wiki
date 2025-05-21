@@ -15,3 +15,11 @@ Moabit or Prezlauerberg (https://maps.app.goo.gl/udGjijpaecn5Xit16, U8+M1)
 ****
 
 https://www.kura-pro.com
+
+***
+
+https://berliner-sv-kreuzberg.de/trainingszeiten-und-trainingsorte/
+
+*** 
+
+https://www.berlinerbaeder.de/kurse/schwimmkurse/
