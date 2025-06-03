@@ -1,3 +1,7 @@
+https://www.berlin.de/special/sport-und-fitness/schwimmbad/freibad/
+
+***
+
 Stadtbad Wilmersdorf https://www.sfw-berlin.de/schwimmausbildung
 
 ***
@@ -23,3 +27,7 @@ https://berliner-sv-kreuzberg.de/trainingszeiten-und-trainingsorte/
 *** 
 
 https://www.berlinerbaeder.de/kurse/schwimmkurse/
+
+***
+
+https://sg-neukoelln.de/schwimmen/schwimmschule
