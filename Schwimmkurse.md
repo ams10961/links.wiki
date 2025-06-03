@@ -31,3 +31,5 @@ https://www.berlinerbaeder.de/kurse/schwimmkurse/
 ***
 
 https://sg-neukoelln.de/schwimmen/schwimmschule
+
+https://www.berlinerbaeder.de/baeder/detail/sportbad-britz/
