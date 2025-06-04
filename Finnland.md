@@ -1,6 +1,6 @@
 https://www.norden.org/en/info-norden/finnish-citizenship
 
-application form https://migri.fi/documents/5202425/5786140/Kansalaisuusaseman+m%C3%A4%C3%A4ritt%C3%A4mispyynt%C3%B6,+KAN_9_en.pdf\\The 
+application form (with payment details) https://migri.fi/documents/5202425/5786140/Kansalaisuusaseman+m%C3%A4%C3%A4ritt%C3%A4mispyynt%C3%B6,+KAN_9_en.pdf\\The 
 
 processing fee for the request is 160 euros. Please pay the processing fee into the bank account of the Finnish Immigration Service before you submit the request.
 
