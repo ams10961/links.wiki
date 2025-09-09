@@ -6,3 +6,11 @@ VHS https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=7256
 VHS https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=732455
 
 https://www.patreon.com/Clubitaliano?redirect=true
+
+Autum 2025
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=754730
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=754729
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=759834
