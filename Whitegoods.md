@@ -1,5 +1,5 @@
 
-Siemens doorseal repart 
+Siemens D12-52 doorseal repair
 
 https://www.youtube.com/watch?v=gP-Bqppz81E
 
