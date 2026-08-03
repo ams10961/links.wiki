@@ -14,3 +14,16 @@ https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=754730
 https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=754729
 
 https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=759834
+
+Autumn 2026
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=796569
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=796205
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=782960
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=796512
+
+https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=798233
+
