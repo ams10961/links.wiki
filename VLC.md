@@ -16,3 +16,5 @@ mac java8 x86_64 https://javadl.oracle.com/webapps/download/AutoDL?BundleId=2523
 https://www.java.com/en/download/
 
 https://forum.makemkv.com/forum/viewforum.php?f=4
+
+https://forum.makemkv.com/forum/viewtopic.php?t=7010
